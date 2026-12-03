@@ -1,0 +1,19 @@
+{
+  "All settings": "全部设置",
+  "Auto (dimmer after sunset)": "自动（日落后调暗）",
+  "Auto (until the car sends data)": "自动（等待车辆提供数据）",
+  "BMW cluster": "BMW 仪表",
+  "Cluster theme": "仪表主题",
+  "Fuel tank size": "油箱容量",
+  "Gotham": "哥谭",
+  "Gotham Cluster": "Gotham 仪表",
+  "Leave BMW's bottom strip clear": "为 BMW 原车底部状态栏留出空间",
+  "Litres": "升",
+  "Match speed": "匹配车速",
+  "Night colours": "夜间配色",
+  "Redline (shift light)": "换挡转速（提示灯）",
+  "Turn": "转向",
+  "km/h, °C, bar": "公里/小时、℃、bar",
+  "mph, °F, psi": "英里/小时、℉、psi",
+  "units": "控制单元"
+}
